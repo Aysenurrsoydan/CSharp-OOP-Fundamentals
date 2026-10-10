@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\bin\Debug\net10.0\matrix-basics.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\bin\Debug\net10.0\matrix-basics.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\bin\Debug\net10.0\matrix-basics.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\bin\Debug\net10.0\matrix-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\bin\Debug\net10.0\matrix-basics.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\refint\matrix-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\matrix-basics.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-basics\obj\Debug\net10.0\ref\matrix-basics.dll

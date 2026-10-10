@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\bin\Debug\net10.0\even-odd.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\bin\Debug\net10.0\even-odd.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\bin\Debug\net10.0\even-odd.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\bin\Debug\net10.0\even-odd.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\bin\Debug\net10.0\even-odd.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\refint\even-odd.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\even-odd.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\even-odd\obj\Debug\net10.0\ref\even-odd.dll

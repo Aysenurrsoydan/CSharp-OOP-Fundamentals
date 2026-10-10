@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\bin\Debug\net10.0\string-basics.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\bin\Debug\net10.0\string-basics.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\bin\Debug\net10.0\string-basics.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\bin\Debug\net10.0\string-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\bin\Debug\net10.0\string-basics.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\refint\string-basics.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\string-basics.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Strings\string-basics\obj\Debug\net10.0\ref\string-basics.dll

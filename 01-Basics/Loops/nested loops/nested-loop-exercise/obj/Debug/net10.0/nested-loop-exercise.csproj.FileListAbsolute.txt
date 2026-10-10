@@ -1,0 +1,31 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\refint\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\ref\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\bin\Debug\net10.0\nested-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\refint\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-loop-exercise.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\ref\nested-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Loops\nested loops\nested-loop-exercise\obj\Debug\net10.0\nested-l.8BD10DF1.Up2Date

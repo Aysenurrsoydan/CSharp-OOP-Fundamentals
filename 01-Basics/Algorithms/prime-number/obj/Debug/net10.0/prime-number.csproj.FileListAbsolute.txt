@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\bin\Debug\net10.0\prime-number.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\bin\Debug\net10.0\prime-number.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\bin\Debug\net10.0\prime-number.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\bin\Debug\net10.0\prime-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\bin\Debug\net10.0\prime-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\refint\prime-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\prime-number.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\prime-number\obj\Debug\net10.0\ref\prime-number.dll

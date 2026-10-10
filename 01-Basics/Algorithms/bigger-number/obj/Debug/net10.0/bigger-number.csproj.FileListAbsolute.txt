@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\bin\Debug\net10.0\bigger-number.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\bin\Debug\net10.0\bigger-number.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\bin\Debug\net10.0\bigger-number.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\bin\Debug\net10.0\bigger-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\bin\Debug\net10.0\bigger-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\refint\bigger-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\bigger-number.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\bigger-number\obj\Debug\net10.0\ref\bigger-number.dll

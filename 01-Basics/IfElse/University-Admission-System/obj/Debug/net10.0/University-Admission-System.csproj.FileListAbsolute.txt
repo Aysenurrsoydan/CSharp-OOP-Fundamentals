@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\bin\Debug\net10.0\University-Admission-System.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\bin\Debug\net10.0\University-Admission-System.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\bin\Debug\net10.0\University-Admission-System.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\bin\Debug\net10.0\University-Admission-System.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\bin\Debug\net10.0\University-Admission-System.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\refint\University-Admission-System.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\University-Admission-System.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\IfElse\University-Admission-System\obj\Debug\net10.0\ref\University-Admission-System.dll

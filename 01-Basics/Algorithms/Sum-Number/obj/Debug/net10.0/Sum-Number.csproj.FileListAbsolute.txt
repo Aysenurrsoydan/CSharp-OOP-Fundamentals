@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\bin\Debug\net10.0\Sum-Number.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\bin\Debug\net10.0\Sum-Number.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\bin\Debug\net10.0\Sum-Number.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\bin\Debug\net10.0\Sum-Number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\bin\Debug\net10.0\Sum-Number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\refint\Sum-Number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\Sum-Number.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\Sum-Number\obj\Debug\net10.0\ref\Sum-Number.dll

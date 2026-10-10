@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\bin\Debug\net10.0\reverse-number.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\bin\Debug\net10.0\reverse-number.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\bin\Debug\net10.0\reverse-number.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\bin\Debug\net10.0\reverse-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\bin\Debug\net10.0\reverse-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\refint\reverse-number.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\reverse-number.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Algorithms\reverse-number\obj\Debug\net10.0\ref\reverse-number.dll

@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\bin\Debug\net10.0\mini-calculator.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\bin\Debug\net10.0\mini-calculator.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\bin\Debug\net10.0\mini-calculator.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\bin\Debug\net10.0\mini-calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\bin\Debug\net10.0\mini-calculator.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\refint\mini-calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\mini-calculator.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Methods\mini-calculator\obj\Debug\net10.0\ref\mini-calculator.dll

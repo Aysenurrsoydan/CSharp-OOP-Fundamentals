@@ -1,0 +1,16 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\bin\Debug\net10.0\Age-Calculator.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\bin\Debug\net10.0\Age-Calculator.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\bin\Debug\net10.0\Age-Calculator.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\bin\Debug\net10.0\Age-Calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\bin\Debug\net10.0\Age-Calculator.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\refint\Age-Calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calculator.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\ref\Age-Calculator.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\Software-Engineering-Term3\CSharp-OOP-Fundamentals\01-Basics\Variables\Age-Calculator\obj\Debug\net10.0\Age-Calc.13973549.Up2Date

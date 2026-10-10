@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ay\u015Fenur\\OneDrive\\Belgeler\\YAZILIM \u00C7ALI\u015EMALARIM\\CSharp-Basics\\Methods\\mini-calculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B40AFD5C-FE9A-CD5B-098F-C3958EB17A74}|mini-calculator.csproj|c:\\users\\ay\u015Fenur\\onedrive\\belgeler\\yazilim \u00E7ali\u015Fmalarim\\csharp-basics\\methods\\mini-calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B40AFD5C-FE9A-CD5B-098F-C3958EB17A74}|mini-calculator.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ay\u015Fenur\\OneDrive\\Belgeler\\YAZILIM \u00C7ALI\u015EMALARIM\\CSharp-Basics\\Methods\\mini-calculator\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ay\u015Fenur\\OneDrive\\Belgeler\\YAZILIM \u00C7ALI\u015EMALARIM\\CSharp-Basics\\Methods\\mini-calculator\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T22:04:49.579Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

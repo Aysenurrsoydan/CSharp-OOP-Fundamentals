@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\bin\Debug\net10.0\break-continue-exercise.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\bin\Debug\net10.0\break-continue-exercise.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\bin\Debug\net10.0\break-continue-exercise.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\bin\Debug\net10.0\break-continue-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\bin\Debug\net10.0\break-continue-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\refint\break-continue-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\break-continue-exercise.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\break continue\break-continue-exercise\obj\Debug\net10.0\ref\break-continue-exercise.dll

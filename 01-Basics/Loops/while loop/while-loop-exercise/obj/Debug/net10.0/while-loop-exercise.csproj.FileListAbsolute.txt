@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\bin\Debug\net10.0\while-loop-exercise.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\bin\Debug\net10.0\while-loop-exercise.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\bin\Debug\net10.0\while-loop-exercise.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\bin\Debug\net10.0\while-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\bin\Debug\net10.0\while-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\refint\while-loop-exercise.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\while-loop-exercise.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\while loop\while-loop-exercise\obj\Debug\net10.0\ref\while-loop-exercise.dll

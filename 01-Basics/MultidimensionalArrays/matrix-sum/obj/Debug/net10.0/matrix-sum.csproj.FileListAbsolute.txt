@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\bin\Debug\net10.0\matrix-sum.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\bin\Debug\net10.0\matrix-sum.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\bin\Debug\net10.0\matrix-sum.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\bin\Debug\net10.0\matrix-sum.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\bin\Debug\net10.0\matrix-sum.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\refint\matrix-sum.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\matrix-sum.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-sum\obj\Debug\net10.0\ref\matrix-sum.dll

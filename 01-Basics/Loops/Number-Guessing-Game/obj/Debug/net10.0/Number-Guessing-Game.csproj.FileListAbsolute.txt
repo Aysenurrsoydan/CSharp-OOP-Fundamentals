@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\bin\Debug\net10.0\Number-Guessing-Game.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\bin\Debug\net10.0\Number-Guessing-Game.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\bin\Debug\net10.0\Number-Guessing-Game.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\bin\Debug\net10.0\Number-Guessing-Game.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\bin\Debug\net10.0\Number-Guessing-Game.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\refint\Number-Guessing-Game.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\Number-Guessing-Game.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\Number-Guessing-Game\obj\Debug\net10.0\ref\Number-Guessing-Game.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "break-continue-exercise/1.0.0": {
+        "runtime": {
+          "break-continue-exercise.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "break-continue-exercise/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

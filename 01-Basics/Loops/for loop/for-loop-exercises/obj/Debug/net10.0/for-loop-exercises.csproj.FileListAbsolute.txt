@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\bin\Debug\net10.0\for-loop-exercises.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\bin\Debug\net10.0\for-loop-exercises.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\bin\Debug\net10.0\for-loop-exercises.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\bin\Debug\net10.0\for-loop-exercises.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\bin\Debug\net10.0\for-loop-exercises.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\refint\for-loop-exercises.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\for-loop-exercises.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\Loops\for loop\for-loop-exercises\obj\Debug\net10.0\ref\for-loop-exercises.dll

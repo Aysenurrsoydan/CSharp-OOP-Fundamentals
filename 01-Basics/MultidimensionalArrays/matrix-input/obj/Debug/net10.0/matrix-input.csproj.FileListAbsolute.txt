@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\bin\Debug\net10.0\matrix-input.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\bin\Debug\net10.0\matrix-input.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\bin\Debug\net10.0\matrix-input.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\bin\Debug\net10.0\matrix-input.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\bin\Debug\net10.0\matrix-input.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\refint\matrix-input.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\matrix-input.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\YAZILIM ÇALIŞMALARIM\CSharp-Basics\MultidimensionalArrays\matrix-input\obj\Debug\net10.0\ref\matrix-input.dll
