@@ -1,0 +1,15 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\bin\Debug\net10.0\ClassesAndObjects.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\bin\Debug\net10.0\ClassesAndObjects.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\bin\Debug\net10.0\ClassesAndObjects.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\bin\Debug\net10.0\ClassesAndObjects.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\bin\Debug\net10.0\ClassesAndObjects.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\refint\ClassesAndObjects.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesAndObjects.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ref\ClassesAndObjects.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\02-Classes-and-Constructors\ClassesAndObjects\obj\Debug\net10.0\ClassesA.F2100DB1.Up2Date
