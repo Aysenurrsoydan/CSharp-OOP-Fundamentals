@@ -1,0 +1,16 @@
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\bin\Debug\net10.0\EncapsulationAndInheritance.exe
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\bin\Debug\net10.0\EncapsulationAndInheritance.deps.json
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\bin\Debug\net10.0\EncapsulationAndInheritance.runtimeconfig.json
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\bin\Debug\net10.0\EncapsulationAndInheritance.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\bin\Debug\net10.0\EncapsulationAndInheritance.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.AssemblyInfoInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.AssemblyInfo.cs
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.csproj.CoreCompileInputs.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.sourcelink.json
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\refint\EncapsulationAndInheritance.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.pdb
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\EncapsulationAndInheritance.genruntimeconfig.cache
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\ref\EncapsulationAndInheritance.dll
+C:\Users\Ayşenur\OneDrive\Belgeler\SOFTWARE\CSharp-OOP-Fundamentals\03-Encapsulation-and-Inheritence\EncapsulationAndInheritance\obj\Debug\net10.0\Encapsul.2B02A3FD.Up2Date
